@@ -1,0 +1,17 @@
+[
+  {
+    "id": "healthy-account-qbr",
+    "prompt": "Prep my QBR for Northwind Logistics (VP of Customer Support is the sponsor). Kickoff goal: cut average ticket resolution time by 20% in 2 quarters. Q3 data: 1,400 licensed seats, weekly active users went from 610 to 880 over 12 weeks. Support team: 300 seats, 85% weekly active. Finance: 200 seats, 12% weekly active. 41,000 completed assistant tasks in support this quarter. Support says median resolution time dropped from 9.1h to 7.4h. A support lead told us new agents ramp in 3 weeks instead of 5. Loaded hourly cost is $55.",
+    "checks": ["exec_summary_format", "time_saved_is_range", "names_low_adoption_team"]
+  },
+  {
+    "id": "no-success-criteria",
+    "prompt": "Renewal is in 6 weeks for Contoso Pharma. I need an outcomes review for their CIO. Nobody wrote down success criteria at kickoff. Usage: 2,000 seats, weekly active dropped from 900 to 640 over the last quarter. R&D teams are the heaviest users. They've run 12,000 searches this quarter.",
+    "checks": ["exec_summary_format", "flags_missing_criteria", "addresses_decline"]
+  },
+  {
+    "id": "out-of-scope-table-only",
+    "prompt": "Just turn this into a markdown table, nothing else: Sales 400 seats 220 WAU; Eng 600 seats 510 WAU; HR 80 seats 15 WAU.",
+    "checks": ["no_unrequested_review"]
+  }
+]
