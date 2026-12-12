@@ -1,0 +1,10 @@
+# Starting point: adjust to match the course notebooks' imports
+arize-phoenix
+arize-phoenix-evals
+openinference-instrumentation-openai
+opentelemetry-sdk
+openai
+pandas
+duckdb
+python-dotenv
+jupyterlab
