@@ -1,3 +1,25 @@
+# Karan's skills
+
+My personal skill marketplace: a fork of [anthropics/skills](https://github.com/anthropics/skills) plus third-party plugins I use and my own skills.
+
+```
+/plugin marketplace add karangupta04/skills
+/plugin install open-capture@karan-skills
+/plugin install document-skills@karan-skills
+```
+
+| Where | What |
+| :--- | :--- |
+| [`skills/`](./skills) | Anthropic's open-source (Apache 2.0) example and document skills |
+| [`plugins/open-capture`](./plugins/open-capture) | [Open Capture](./plugins/open-capture/UPSTREAM.md): agent-recorded PR demo videos and Before/After shots (MIT, pinned copy) |
+| [`my-skills/`](./my-skills) | My own skills ([how to add one](./my-skills/README.md)) |
+
+Not included: Claude's built-in skills that are proprietary to Anthropic (for example computer-use, chrome-browser, built-in-browser, artifact-emulator, deep-research, docs). Their license forbids copying them out of Claude, and they are already available in every Claude session.
+
+Note: install commands further down that say `anthropics/skills` or `@anthropic-agent-skills` refer to upstream; in this fork use `karangupta04/skills` and `@karan-skills`.
+
+---
+
 > **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io).
 
 [![skills.sh](https://skills.sh/b/anthropics/skills)](https://skills.sh/anthropics/skills)

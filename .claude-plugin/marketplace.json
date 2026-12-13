@@ -1,12 +1,11 @@
 {
-  "name": "anthropic-agent-skills",
+  "name": "karan-skills",
   "owner": {
-    "name": "Keith Lazuka",
-    "email": "klazuka@anthropic.com"
+    "name": "Karan Gupta"
   },
   "metadata": {
-    "description": "Anthropic example skills",
-    "version": "1.0.0"
+    "description": "Karan's skills: Anthropic's open-source example skills, curated third-party plugins, and personal skills",
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -40,8 +39,7 @@
         "./skills/web-artifacts-builder",
         "./skills/webapp-testing"
       ]
-    }
-    ,
+    },
     {
       "name": "claude-api",
       "description": "Claude API and SDK documentation skill for building LLM-powered applications",
@@ -68,6 +66,14 @@
       "skills": [
         "./skills/discernment-nudge"
       ]
+    },
+    {
+      "name": "open-capture",
+      "description": "Record UI changes and turn them into redacted demo videos or Before/After shots for PRs (MCP server + 6 skills). Vendored from Shubhamsaboo/awesome-llm-apps @ 8d0e593, MIT.",
+      "source": "./plugins/open-capture",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "development"
     }
   ]
 }
